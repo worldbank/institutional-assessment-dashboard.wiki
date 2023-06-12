@@ -16,3 +16,12 @@ To start developing CLIAR dashboard, please follow the following steps:
 3. Request access to data from project administrators.
 4. Create a separate branch to develop your code base.
 5. Once the functionalities are mature and operational, issue a pull request to merge into main.
+
+# Expectations
+
+We outline the following expectations for team collaboration:
+
+1. Be kind. We are working together to improve this project, and leading with kindness will ensure that our collaboration occurs in a conducive environment.
+2. Be respectful. This means that when you are merging code into main, you are respectful of the reviewer and collaborators. Detail what you are doing, how you are doing it, and convey that in a respectful tone.
+3. Be communicative. Open-source development is challenging, in particular for complex environments such as ours. The more you communicate, the better will be your and your team's experience.
+4. Be documentation-driven. A key pillar for sustainable and efficient development is proper documentatin. This means both commenting in-line for your code, but also creating business-level documentation to communicate to non-technical audiences.
