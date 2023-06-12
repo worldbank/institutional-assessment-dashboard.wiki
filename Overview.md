@@ -1,4 +1,4 @@
-# Repository Structure:
+# Repository Structure
 
 This GitHub repository comprises two components:
 
